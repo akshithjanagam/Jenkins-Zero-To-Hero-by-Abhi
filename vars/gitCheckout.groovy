@@ -1,3 +1,3 @@
 def call() {
-  sh 'git '
+  sh 'git https://github.com/akshithjanagam/Docker-Project.git'
 }
